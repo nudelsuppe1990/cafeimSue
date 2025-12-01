@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Café im Süden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/cafe-im-sueden-bad-toelz.png" alt="Café im Süden Logo">
+            </a>
+            <button class="mobile-menu-btn" aria-label="Menü öffnen">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Start</a></li>
+                <li><a href="ueber-uns.html">Über uns</a></li>
+                <li><a href="karte.html">Angebot</a></li>
+                <li><a href="partner.html">Partner</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="kontakt.html" class="btn-nav">Kontakt & Reservierung</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header header-large" style="background-image: url('images/veranstaltung.jpg');">
+        <div class="container">
+            <h1>Blog & News</h1>
+            <p>Neuigkeiten aus dem Café</p>
+        </div>
+    </header>
+
+    <section class="section-padding" style="padding-bottom: 40vh;">
+        <div class="container">
+            <div class="blog-grid">
+
+                <div class="blog-card reveal">
+                    <div class="blog-content">
+                        <span class="blog-date">20. Oktober 2024</span>
+                        <h3>Herbstliche Genüsse</h3>
+                        <p>Der Herbst ist da und mit ihm unsere neuen Kuchenkreationen. Probieren Sie unseren
+                            Kürbis-Cheesecake oder den klassischen Zwetschgendatschi mit Streuseln.</p>
+                        <a href="#" class="link-gold" style="color: var(--secondary-color);">Weiterlesen →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card reveal">
+                    <div class="blog-content">
+                        <span class="blog-date">15. September 2024</span>
+                        <h3>Neue Öffnungszeiten</h3>
+                        <p>Wir haben unsere Öffnungszeiten angepasst, um noch länger für Sie da zu sein. Ab sofort sind
+                            wir auch am Sonntag bis 16:00 Uhr für Sie geöffnet.</p>
+                        <a href="#" class="link-gold" style="color: var(--secondary-color);">Weiterlesen →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card reveal">
+                    <div class="blog-content">
+                        <span class="blog-date">01. August 2024</span>
+                        <h3>Unser Sommerfest</h3>
+                        <p>Ein Rückblick auf unser wunderbares Sommerfest mit Live-Musik, Grillbuffet und vielen
+                            glücklichen Gästen. Danke an alle, die dabei waren!</p>
+                        <a href="#" class="link-gold" style="color: var(--secondary-color);">Weiterlesen →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card reveal">
+                    <div class="blog-content">
+                        <span class="blog-date">10. Juli 2024</span>
+                        <h3>Neu im Team: Barista Max</h3>
+                        <p>Wir freuen uns, Max in unserem Team begrüßen zu dürfen. Er ist ein wahrer Künstler an der
+                            Siebträgermaschine und zaubert die schönsten Latte Art Motive.</p>
+                        <a href="#" class="link-gold" style="color: var(--secondary-color);">Weiterlesen →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <section class="section-padding bg-dark text-white section-sticky-compact"
+        style="background-color: var(--primary-color); z-index: 4;">
+        <div class="container">
+            <div class="contact-grid"
+                style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; align-items: start;">
+                <div class="contact-left reveal-left">
+                    <h2>Kontakt & Besuch</h2>
+                    <p style="margin-bottom: 30px;">Wir freuen uns darauf, Sie bei uns begrüßen zu dürfen.
+                        Reservierungen nehmen wir gerne telefonisch entgegen.</p>
+
+                    <div class="address-map-container" style="display: flex; gap: 30px;">
+                        <div class="address-info">
+                            <div class="info-block" style="margin-bottom: 20px;">
+                                <h3>Adresse</h3>
+                                <p>Rathausgasse 4<br>83646 Bad Tölz</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Rathausgasse%204%2083646%20Bad%20T%C3%B6lz"
+                                    target="_blank" class="link-gold"
+                                    style="color: var(--secondary-color); font-size: 0.9rem;">Auf Karte anzeigen →</a>
+                            </div>
+
+                            <div class="info-block">
+                                <h3>Kontakt</h3>
+                                <p>Tel: <a href="tel:+4980417935174" style="color: inherit;">08041 793 51 74</a><br>
+                                    Email: <a href="mailto:info@cafeimsueden.de"
+                                        style="color: inherit;">info@cafeimsueden.de</a></p>
+                            </div>
+                        </div>
+
+                        <div class="map-small">
+                            <iframe
+                                src="https://maps.google.com/maps?q=Rathausgasse%204%2C%2083646%20Bad%20T%C3%B6lz&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                width="180" height="150" style="border:0; border-radius: 8px; opacity: 0.9;"
+                                allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="opening-hours reveal-right"
+                    style="background-color: rgba(255, 255, 255, 0.05); padding: 40px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.1);">
+                    <h3>Öffnungszeiten</h3>
+                    <ul class="hours-list">
+                        <li
+                            style="display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                            <span>Montag - Freitag</span>
+                            <span>08:30 – 18:00 Uhr</span>
+                        </li>
+                        <li style="display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 0;">
+                            <span>Samstag - Sonntag</span>
+                            <span>09:00 – 16:00 Uhr</span>
+                        </li>
+                    </ul>
+                    <div class="note" style="margin-top: 20px; text-align: center; color: var(--secondary-color);">
+                        <p>Kein Ruhetag!</p>
+                        <p>Kaffee, Kuchen & kleine Gerichte auch <strong>To Go</strong>.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright"
+                style="text-align: center; margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); color: var(--secondary-color); font-size: 0.8rem;">
+                &copy; 2025 Café im Süden. Alle Rechte vorbehalten.
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
